@@ -1,0 +1,6 @@
+{
+  "name": "Satinade — The Silk Room",
+  "description": "An interactive 3D curved art-print gallery passage showcasing nine couture gouache prints by Satinade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
